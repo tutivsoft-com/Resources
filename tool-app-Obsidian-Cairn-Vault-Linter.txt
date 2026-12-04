@@ -1,0 +1,60 @@
+{
+  "m": 1,
+  "mm": 2,
+  "a": "a",
+  "aa": "b",
+  "n": "https://raw.githubusercontent.com/tutivsoft-com/Resources/main/tool-app-Obsidian-Cairn-Vault-Linter-next.txt",
+  "nn": "https://raw.githubusercontent.com/tutivsoft-com/Resources/main/tool-app-Obsidian-Cairn-Vault-Linter-index.json",
+  "z": "inactive",
+  "h": "sha256:dcb9dd03b5da703f04a58deae2f591cf147ebee2ee1ecec7e6c374ff8137c9a8",
+  "r": [
+    {
+      "i": "a",
+      "ii": "active",
+      "s": "0",
+      "ss": "1",
+      "t": 0,
+      "v": {
+        "q": 1,
+        "x": "AES-256-GCM",
+        "w": "PBKDF2-HMAC-SHA256",
+        "n": 210000,
+        "a": "SQCMoouyH0LZzMSfBU//jQ==",
+        "b": "NfuDqflUL9vjsec8",
+        "c": "F+Ch6TCTrfAHzPBPzag6tTFXv9LP2ZwH+MjtZKsLUcoyCOGRs7Rs4SJY7AcRQ8r/DU+uxBOJTB32dldFwpRLeKUOxrzGGSRHWQ==",
+        "d": "SkVE2oF3vW8fJl5HFOmK8g==",
+        "qq": 0,
+        "xx": "AES-192-GCM",
+        "ww": "PBKDF2-HMAC-SHA1",
+        "nn": 100000,
+        "aa": "vMBqpRzlR+hqdY5IN6fyqw==",
+        "bb": "zKr8LYweD/K4rK2t",
+        "cc": "aPl68Y0SFUdHWkOdE+NIDdaHSsA9PxkCn6gUo+Afe0BHseRir+txGf4+c8qIJYMQ"
+      }
+    },
+    {
+      "i": "b",
+      "ii": "next",
+      "s": "1",
+      "ss": "0",
+      "t": 1,
+      "v": {
+        "q": 1,
+        "x": "AES-256-GCM",
+        "w": "PBKDF2-HMAC-SHA256",
+        "n": 210000,
+        "a": "SQCMoouyH0LZzMSfBU//jQ==",
+        "b": "NfuDqflUL9vjsec8",
+        "c": "F+Ch6TCTrfAHzPBPzag6tTFXv9LP2ZwH+MjtZKsLUcoyCOGRs7Rs4SJY7AcRQ8r/DU+uxBOJTB32dldFwpRLeKUOxrzGGSRHWQ==",
+        "d": "SkVE2oF3vW8fJl5HFOmK8g==",
+        "qq": 0,
+        "xx": "AES-192-GCM",
+        "ww": "PBKDF2-HMAC-SHA1",
+        "nn": 100000,
+        "aa": "vMBqpRzlR+hqdY5IN6fyqw==",
+        "bb": "zKr8LYweD/K4rK2t",
+        "cc": "aPl68Y0SFUdHWkOdE+NIDdaHSsA9PxkCn6gUo+Afe0BHseRir+txGf4+c8qIJYMQ"
+      }
+    }
+  ]
+}
