@@ -1,0 +1,60 @@
+{
+  "m": 1,
+  "mm": 2,
+  "a": "a",
+  "aa": "b",
+  "n": "",
+  "nn": "",
+  "z": "inactive",
+  "h": "sha256:eb5b853b84012eca343e68dee6a610586340ff0aa037e41421c4647b910df576",
+  "r": [
+    {
+      "i": "a",
+      "ii": "active",
+      "s": "0",
+      "ss": "1",
+      "t": 0,
+      "v": {
+        "q": 1,
+        "x": "AES-256-GCM",
+        "w": "PBKDF2-HMAC-SHA256",
+        "n": 210000,
+        "a": "GNwoDMM6S34Ei1kt4dCkhw==",
+        "b": "BAG0NnM20jWI4wvo",
+        "c": "2apxyfgR2qv8um9aJ0QRmCZBkH0uB/dxHTci8uZ/AEENkmEMk4jNWUN4MvmENHaMt+332UA+/dZgHmZaiVvBfdJBwAnA692/sA==",
+        "d": "YQ1TvHYZIKT8Y5VibP6O3A==",
+        "qq": 0,
+        "xx": "AES-192-GCM",
+        "ww": "PBKDF2-HMAC-SHA1",
+        "nn": 100000,
+        "aa": "kWqHPJbH3UEN6lRWH4Uapg==",
+        "bb": "VLB4jwUH8OETDu3I",
+        "cc": "kOhKfzz2WcpxxPO7TqWXpZ08drmEiiEJERkyGRIOZruZRl6phc+5GMXYW1ifIJ8V"
+      }
+    },
+    {
+      "i": "b",
+      "ii": "next",
+      "s": "1",
+      "ss": "0",
+      "t": 1,
+      "v": {
+        "q": 1,
+        "x": "AES-256-GCM",
+        "w": "PBKDF2-HMAC-SHA256",
+        "n": 210000,
+        "a": "43gTpzHPdmXAJKiz7L7T3A==",
+        "b": "bAdBL35Jrql+VxxR",
+        "c": "4D3CTKX6U6cDP2VJj0p42Idc53Bt3poGv2Jjnl1R0xWkuDoSuztnHY1kqYn8s07Ou+Aoh89wwsxGf08A+OOAc18jD5JnhwsZAQ==",
+        "d": "mXqB/YWc/OI6y7VdSlyDgA==",
+        "qq": 0,
+        "xx": "AES-192-GCM",
+        "ww": "PBKDF2-HMAC-SHA1",
+        "nn": 100000,
+        "aa": "v7F4/u27jics9Kx2s/Ppow==",
+        "bb": "IaKfqQ0BXQL67paM",
+        "cc": "39nsP3IllXaigPdaQeKYc33js2L9KM8sE5/S+LKD/CcEj8GEPaP/m8ER2foRUKM9"
+      }
+    }
+  ]
+}

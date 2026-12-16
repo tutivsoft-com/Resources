@@ -6,7 +6,7 @@
   "n": "https://raw.githubusercontent.com/tutivsoft-com/Resources/main/desktop-app-Artemis-macos-next.txt",
   "nn": "https://raw.githubusercontent.com/tutivsoft-com/Resources/main/desktop-app-Artemis-macos-index.json",
   "z": "inactive",
-  "h": "sha256:f5b3f1074d518f769b96b5ba88525a71cbb9db825a472b5710f0f212e438e322",
+  "h": "sha256:76472d5ac381dbd72ddaa205fd2053eef36c420f1f36b475fe5f93cb08475fa6",
   "r": [
     {
       "i": "a",
@@ -19,17 +19,17 @@
         "x": "AES-256-GCM",
         "w": "PBKDF2-HMAC-SHA256",
         "n": 210000,
-        "a": "6TJeG2+Adx0wKviv5MUH1A==",
-        "b": "MwGGpWNcJ/hB2fCW",
-        "c": "0nvTYynwwIpvGakZgPj3TB4LU5UMpovmBxGd2r4ZWNm33xsVKqZ6Bkm58qIptkzsJIRYnLQDyi4qRiRUybYNoaJZVW1xNpKTcw==",
-        "d": "BQ1L5voWYonCyGMIy8lG5w==",
+        "a": "Cce6+QqrfFIsNKtBasg+bg==",
+        "b": "YfpNpnBt3YLWaBDf",
+        "c": "Vo/x4IH9UuPty7irItOxhSVV2Mw1l140iPkALAFvnnIDfTcr/nENFhzEJPpBtPyY6fwWIycqarqkKX2IANot18eNd7lZWtgA3w==",
+        "d": "tmRKB4kUut5NuvYMJHE0Jg==",
         "qq": 0,
         "xx": "AES-192-GCM",
         "ww": "PBKDF2-HMAC-SHA1",
         "nn": 100000,
-        "aa": "+laGUmrEbFhF/Fun9bylNg==",
-        "bb": "oGMZMGZpRWetAiG1",
-        "cc": "h45C7RPzhCdKD69DTNewCzLE/ZjsGcY9M2ufGh2labziCgChhyoeSsbpNt9S1aeS"
+        "aa": "l69dWIuEnzKulrss4VKalQ==",
+        "bb": "oJM/4br9MdUK7VYs",
+        "cc": "UuzxPkkYQwRTiElTejRWNN81MXhmePwpxCUmadTy0RxMI0kPK6oKlmZ7WWJuOLBL"
       }
     },
     {
@@ -43,17 +43,17 @@
         "x": "AES-256-GCM",
         "w": "PBKDF2-HMAC-SHA256",
         "n": 210000,
-        "a": "6TJeG2+Adx0wKviv5MUH1A==",
-        "b": "MwGGpWNcJ/hB2fCW",
-        "c": "0nvTYynwwIpvGakZgPj3TB4LU5UMpovmBxGd2r4ZWNm33xsVKqZ6Bkm58qIptkzsJIRYnLQDyi4qRiRUybYNoaJZVW1xNpKTcw==",
-        "d": "BQ1L5voWYonCyGMIy8lG5w==",
+        "a": "RS05NVAhX5xiiGDMi5wWJw==",
+        "b": "iWbjmIlLiPUj37ZL",
+        "c": "oe+iw4BuCSaRyIgQ+wt1CcbtgEYETvxjL3YmI+pJ9q9HIq6XywVoLeZ/XOt+aPXVGs3UtBeXC3f+uaPLul7wiyU9a4pjuvXSQQ==",
+        "d": "MssrcpGregMLS3r6LINFTQ==",
         "qq": 0,
         "xx": "AES-192-GCM",
         "ww": "PBKDF2-HMAC-SHA1",
         "nn": 100000,
-        "aa": "+laGUmrEbFhF/Fun9bylNg==",
-        "bb": "oGMZMGZpRWetAiG1",
-        "cc": "h45C7RPzhCdKD69DTNewCzLE/ZjsGcY9M2ufGh2labziCgChhyoeSsbpNt9S1aeS"
+        "aa": "uYERlaHsgs7MJjciZy4PLg==",
+        "bb": "1aHrBwU8Ytd4ftn5",
+        "cc": "oZDhJaQqv03GDCro2Abdhz/l+BYpEQKG3ACW6qi8Kb9ZiUwLPHmrV5kFDXm7/UWB"
       }
     }
   ]

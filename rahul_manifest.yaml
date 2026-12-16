@@ -2,7 +2,7 @@ app_name: "Resources"
 repo_name: "Resources"
 account_origin: "tutivsoft-com"
 lifecycle_status: active
-version: "0.0.3"
+version: "0.0.4"
 ai_model: unknown
 ai_model_confidence: low
 summary_1line: "Resources"
