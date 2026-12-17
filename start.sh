@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-printf "%s\n" "Resources: see README.md and architecture.md for the native app/component workflow."
+printf "%s\n" "Resources: run python -B check_resources.py from the repository root. See README.md and architecture.md."

@@ -1,15 +1,9 @@
 # Resources architecture
 
-Repository: [tutivsoft-com/Resources](https://github.com/tutivsoft-com/Resources).
+[tutivsoft-com/Resources](https://github.com/tutivsoft-com/Resources) contains shared data. Each consuming application owns its loader, cache, error handling and user interface.
 
-Resources
+* Most root `.txt` files contain JSON with active and next encrypted slots. The [offline checker](check_resources.py) verifies the slot mapping, algorithm names, positive iteration counts, Base64 encoding, salt, nonce and tag sizes, nonempty ciphertext and digest syntax. It permits empty string metadata. It cannot authenticate ciphertext or verify the digest against plaintext.
+* Two lists hold domain names and labeled identifiers. The checker validates their syntax and rejects duplicate domains or identifiers. Keep individual entries out of test reports.
+* [start.sh](start.sh) prints guidance and exits. Run it with Bash. No application build or server is required.
 
-This is a source inventory observed on 2026-10-16; it does not establish deployment or runtime readiness.
-
-Project descriptors:
-
-- No application build descriptor is tracked; this repository stores supporting material.
-
-Entry points:
-
-- Refer to the repository README and existing scripts for component-specific operation.
+See the [README](README.md) for the local check command.

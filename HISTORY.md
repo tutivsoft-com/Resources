@@ -1,6 +1,6 @@
 # Repository history
 
-History is preserved in this repository’s Git log and release tags.
+History is preserved in this repository’s Git log.
 
 Before the 2026-10-16 maintenance pass: `cc867bf 2026-10-12T15:48:38+05:30 docs:require-agents-to-use-primary-branch`.
 
